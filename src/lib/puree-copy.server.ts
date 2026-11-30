@@ -1,7 +1,7 @@
-// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-11-30.
+// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-01.
 // Server-only. Used by syncPuree when Puree can't be read live (no token / Calendar link). Refreshed daily
 // with scripts/copy-puree-from-calendar.mts.
-export const PUREE_COPY_AT = "2026-11-30";
+export const PUREE_COPY_AT = "2026-12-01";
 
 export interface PureeCopyRow { account: "relish" | "gingers"; puree_id: string; reference: string | null; title: string; client_name: string | null; contact_name: string | null; day: string; start_time: string | null; pax: number | null; state: string | null; order_url: string | null }
 
@@ -3811,7 +3811,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "contact_name": "Yumi",
   "day": "2026-11-28",
   "start_time": "19:00",
-  "pax": 50,
+  "pax": 49,
   "state": "accepted",
   "order_url": "https://puree.app/orders/41238"
  },
@@ -4063,6 +4063,32 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/50168"
  },
  {
+  "account": "relish",
+  "puree_id": "53758",
+  "reference": "309",
+  "title": "Ralph Lauren Ocean Terminal",
+  "client_name": "Ralph Lauren Ocean Terminal",
+  "contact_name": "Kent Lam",
+  "day": "2026-12-02",
+  "start_time": null,
+  "pax": null,
+  "state": "accepted",
+  "order_url": "https://puree.app/orders/53758"
+ },
+ {
+  "account": "relish",
+  "puree_id": "53790",
+  "reference": "312",
+  "title": "Ralph Lauren Princes Building",
+  "client_name": "Ralph Lauren Princes Building",
+  "contact_name": "Yin Yin",
+  "day": "2026-12-02",
+  "start_time": null,
+  "pax": null,
+  "state": "accepted",
+  "order_url": "https://puree.app/orders/53790"
+ },
+ {
   "account": "gingers",
   "puree_id": "52629",
   "reference": "197.1",
@@ -4072,7 +4098,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-02",
   "start_time": null,
   "pax": 26,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/52629"
  },
  {
@@ -4139,6 +4165,58 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": null,
   "state": "accepted",
   "order_url": "https://puree.app/orders/49600"
+ },
+ {
+  "account": "relish",
+  "puree_id": "53786",
+  "reference": "310",
+  "title": "Event",
+  "client_name": "",
+  "contact_name": "",
+  "day": "2026-12-03",
+  "start_time": null,
+  "pax": null,
+  "state": "draft",
+  "order_url": "https://puree.app/orders/53786"
+ },
+ {
+  "account": "relish",
+  "puree_id": "53787",
+  "reference": "311",
+  "title": "Myka Greek HK",
+  "client_name": "Myka Greek HK",
+  "contact_name": "Aleksandr Vasilev",
+  "day": "2026-12-03",
+  "start_time": null,
+  "pax": null,
+  "state": "accepted",
+  "order_url": "https://puree.app/orders/53787"
+ },
+ {
+  "account": "relish",
+  "puree_id": "53802",
+  "reference": "313",
+  "title": "Ralph Lauren Pacific Place",
+  "client_name": "Ralph Lauren Pacific Place",
+  "contact_name": "Reese Lee",
+  "day": "2026-12-03",
+  "start_time": null,
+  "pax": null,
+  "state": "accepted",
+  "order_url": "https://puree.app/orders/53802"
+ },
+ {
+  "account": "relish",
+  "puree_id": "53824",
+  "reference": "314",
+  "title": "Event",
+  "client_name": "",
+  "contact_name": "",
+  "day": "2026-12-03",
+  "start_time": null,
+  "pax": null,
+  "state": "submitted",
+  "order_url": "https://puree.app/orders/53824"
  },
  {
   "account": "relish",
@@ -4267,21 +4345,8 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-03",
   "start_time": "17:30",
   "pax": 150,
-  "state": "pending",
+  "state": "declined",
   "order_url": "https://puree.app/orders/45056"
- },
- {
-  "account": "relish",
-  "puree_id": "50970",
-  "reference": "249.1",
-  "title": "Amanda Foster",
-  "client_name": "Amanda Foster",
-  "contact_name": "Amanda Foster",
-  "day": "2026-12-03",
-  "start_time": "18:00",
-  "pax": 25,
-  "state": "accepted",
-  "order_url": "https://puree.app/orders/50970"
  },
  {
   "account": "gingers",
@@ -4293,8 +4358,21 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-03",
   "start_time": "18:00",
   "pax": 35,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/53039"
+ },
+ {
+  "account": "relish",
+  "puree_id": "50970",
+  "reference": "249.1",
+  "title": "Amanda Foster",
+  "client_name": "Amanda Foster",
+  "contact_name": "Amanda Foster",
+  "day": "2026-12-03",
+  "start_time": "18:30",
+  "pax": 20,
+  "state": "accepted",
+  "order_url": "https://puree.app/orders/50970"
  },
  {
   "account": "gingers",
@@ -4362,6 +4440,32 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/51505"
  },
  {
+  "account": "gingers",
+  "puree_id": "53765",
+  "reference": "208.1",
+  "title": "PP DO",
+  "client_name": "Pfizer",
+  "contact_name": "Eunis Cheung",
+  "day": "2026-12-04",
+  "start_time": null,
+  "pax": 40,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/53765"
+ },
+ {
+  "account": "gingers",
+  "puree_id": "53766",
+  "reference": "209.1",
+  "title": "SBuffet DO",
+  "client_name": "Pfizer",
+  "contact_name": "Eunis Cheung",
+  "day": "2026-12-04",
+  "start_time": null,
+  "pax": 40,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/53766"
+ },
+ {
   "account": "relish",
   "puree_id": "46749",
   "reference": "148.1",
@@ -4397,7 +4501,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-04",
   "start_time": "10:00",
   "pax": 100,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/51785"
  },
  {
@@ -4531,32 +4635,6 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/46503"
  },
  {
-  "account": "relish",
-  "puree_id": "52500",
-  "reference": "285.1",
-  "title": "Elds",
-  "client_name": "Elds",
-  "contact_name": "Elds",
-  "day": "2026-12-04",
-  "start_time": "20:00",
-  "pax": null,
-  "state": "pending",
-  "order_url": "https://puree.app/orders/52500"
- },
- {
-  "account": "relish",
-  "puree_id": "52516",
-  "reference": "286.1",
-  "title": "Elds",
-  "client_name": "Elds",
-  "contact_name": "Elds",
-  "day": "2026-12-04",
-  "start_time": "20:00",
-  "pax": null,
-  "state": "pending",
-  "order_url": "https://puree.app/orders/52516"
- },
- {
   "account": "gingers",
   "puree_id": "51512",
   "reference": "181.1",
@@ -4592,7 +4670,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-05",
   "start_time": "10:00",
   "pax": 100,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/51786"
  },
  {
@@ -4657,7 +4735,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-06",
   "start_time": "10:00",
   "pax": 100,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/52541"
  },
  {
@@ -4698,6 +4776,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": 60,
   "state": "declined",
   "order_url": "https://puree.app/orders/48216"
+ },
+ {
+  "account": "relish",
+  "puree_id": "52516",
+  "reference": "286.1",
+  "title": "Elds",
+  "client_name": "Elds",
+  "contact_name": "Elds",
+  "day": "2026-12-06",
+  "start_time": "20:00",
+  "pax": null,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/52516"
  },
  {
   "account": "relish",
@@ -5112,7 +5203,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-11",
   "start_time": "17:00",
   "pax": 80,
-  "state": "pending",
+  "state": "declined",
   "order_url": "https://puree.app/orders/46996"
  },
  {
@@ -5345,7 +5436,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "contact_name": "Sharmini Chetwode",
   "day": "2026-12-17",
   "start_time": "19:00",
-  "pax": 50,
+  "pax": 80,
   "state": "accepted",
   "order_url": "https://puree.app/orders/44757"
  },
@@ -5507,6 +5598,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
  },
  {
   "account": "gingers",
+  "puree_id": "53645",
+  "reference": "206.1",
+  "title": "Feste-ive DO",
+  "client_name": "Lina Choi",
+  "contact_name": "Lina Choi",
+  "day": "2026-12-24",
+  "start_time": null,
+  "pax": 20,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/53645"
+ },
+ {
+  "account": "gingers",
   "puree_id": "53061",
   "reference": "201.1",
   "title": "Christmas Eve Dinner",
@@ -5556,6 +5660,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": 10,
   "state": "accepted",
   "order_url": "https://puree.app/orders/53261"
+ },
+ {
+  "account": "gingers",
+  "puree_id": "53800",
+  "reference": "210.1",
+  "title": "Christmas sit-down lunch",
+  "client_name": "FÊTE Event Planner",
+  "contact_name": "Cathy Cheung",
+  "day": "2026-12-25",
+  "start_time": "12:00",
+  "pax": 12,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/53800"
  },
  {
   "account": "relish",
@@ -5665,13 +5782,13 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "account": "gingers",
   "puree_id": "52306",
   "reference": "190.1",
-  "title": "Yoo Mee",
+  "title": "BBQ with Chef x 1",
   "client_name": "Yoo Mee",
   "contact_name": "Yoo Mee",
   "day": "2026-12-31",
   "start_time": "20:00",
   "pax": 15,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/52306"
  },
  {
@@ -5689,16 +5806,16 @@ export const PUREE_COPY: PureeCopyRow[] = [
  },
  {
   "account": "gingers",
-  "puree_id": "41928",
-  "reference": "71.1",
-  "title": "Point72",
-  "client_name": "Point72",
-  "contact_name": "Niki Yip",
-  "day": "2027-01-01",
-  "start_time": "08:30",
-  "pax": 120,
-  "state": "expired",
-  "order_url": "https://puree.app/orders/41928"
+  "puree_id": "53764",
+  "reference": "207.1",
+  "title": "SCP DO",
+  "client_name": "Johnson Stokes & Master",
+  "contact_name": "Vivian Choi",
+  "day": "2027-01-04",
+  "start_time": null,
+  "pax": 70,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/53764"
  },
  {
   "account": "gingers",
@@ -5907,6 +6024,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": 300,
   "state": "pending",
   "order_url": "https://puree.app/orders/50687"
+ },
+ {
+  "account": "gingers",
+  "puree_id": "41928",
+  "reference": "71.1",
+  "title": "Point72",
+  "client_name": "Point72",
+  "contact_name": "Niki Yip",
+  "day": "2027-03-31",
+  "start_time": "08:30",
+  "pax": 120,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/41928"
  },
  {
   "account": "gingers",
