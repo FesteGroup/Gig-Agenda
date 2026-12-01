@@ -1,7 +1,7 @@
-// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-01.
+// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-02.
 // Server-only. Used by syncPuree when Puree can't be read live (no token / Calendar link). Refreshed daily
 // with scripts/copy-puree-from-calendar.mts.
-export const PUREE_COPY_AT = "2026-12-01";
+export const PUREE_COPY_AT = "2026-12-02";
 
 export interface PureeCopyRow { account: "relish" | "gingers"; puree_id: string; reference: string | null; title: string; client_name: string | null; contact_name: string | null; day: string; start_time: string | null; pax: number | null; state: string | null; order_url: string | null }
 
@@ -4209,13 +4209,13 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "account": "relish",
   "puree_id": "53824",
   "reference": "314",
-  "title": "Event",
-  "client_name": "",
-  "contact_name": "",
+  "title": "Myka Greek HK",
+  "client_name": "Myka Greek HK",
+  "contact_name": "Aleksandr Vasilev",
   "day": "2026-12-03",
   "start_time": null,
   "pax": null,
-  "state": "submitted",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/53824"
  },
  {
@@ -4436,7 +4436,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-04",
   "start_time": null,
   "pax": 14,
-  "state": "pending",
+  "state": "declined",
   "order_url": "https://puree.app/orders/51505"
  },
  {
@@ -4449,21 +4449,8 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-04",
   "start_time": null,
   "pax": 40,
-  "state": "pending",
+  "state": "declined",
   "order_url": "https://puree.app/orders/53765"
- },
- {
-  "account": "gingers",
-  "puree_id": "53766",
-  "reference": "209.1",
-  "title": "SBuffet DO",
-  "client_name": "Pfizer",
-  "contact_name": "Eunis Cheung",
-  "day": "2026-12-04",
-  "start_time": null,
-  "pax": 40,
-  "state": "pending",
-  "order_url": "https://puree.app/orders/53766"
  },
  {
   "account": "relish",
@@ -4636,19 +4623,6 @@ export const PUREE_COPY: PureeCopyRow[] = [
  },
  {
   "account": "gingers",
-  "puree_id": "51512",
-  "reference": "181.1",
-  "title": "Sharing platters",
-  "client_name": "Saida Baroudi",
-  "contact_name": "Saida Baroudi",
-  "day": "2026-12-04",
-  "start_time": "20:00",
-  "pax": 14,
-  "state": "pending",
-  "order_url": "https://puree.app/orders/51512"
- },
- {
-  "account": "gingers",
   "puree_id": "42686",
   "reference": "83.1",
   "title": "Xmas lunch drop-off",
@@ -4683,7 +4657,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-05",
   "start_time": "18:30",
   "pax": 40,
-  "state": "pending",
+  "state": "declined",
   "order_url": "https://puree.app/orders/48279"
  },
  {
@@ -4696,7 +4670,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-05",
   "start_time": "18:30",
   "pax": 40,
-  "state": "pending",
+  "state": "declined",
   "order_url": "https://puree.app/orders/49105"
  },
  {
@@ -4791,6 +4765,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/52516"
  },
  {
+  "account": "gingers",
+  "puree_id": "54056",
+  "reference": "215.1",
+  "title": "Bento Box",
+  "client_name": "Pfizer",
+  "contact_name": "Julie",
+  "day": "2026-12-07",
+  "start_time": null,
+  "pax": 40,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54056"
+ },
+ {
   "account": "relish",
   "puree_id": "49622",
   "reference": "224.1",
@@ -4828,6 +4815,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": 60,
   "state": "declined",
   "order_url": "https://puree.app/orders/46697"
+ },
+ {
+  "account": "gingers",
+  "puree_id": "54065",
+  "reference": "217.1",
+  "title": "Lunch",
+  "client_name": "Jones Day",
+  "contact_name": "Mandy Yung",
+  "day": "2026-12-08",
+  "start_time": "12:45",
+  "pax": 15,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54065"
  },
  {
   "account": "gingers",
@@ -5233,6 +5233,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/47787"
  },
  {
+  "account": "gingers",
+  "puree_id": "53919",
+  "reference": "211.1",
+  "title": "Buffet Lunch for Medical Preceptorship",
+  "client_name": "Woolford Medical Media Ltd",
+  "contact_name": "Imogen March",
+  "day": "2026-12-12",
+  "start_time": "12:20",
+  "pax": 64,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/53919"
+ },
+ {
   "account": "relish",
   "puree_id": "52290",
   "reference": "279.1",
@@ -5309,6 +5322,32 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": 100,
   "state": "declined",
   "order_url": "https://puree.app/orders/50705"
+ },
+ {
+  "account": "relish",
+  "puree_id": "54068",
+  "reference": "316.1",
+  "title": "Private Christmas Dinner | Project 21",
+  "client_name": "Francesca Busuito",
+  "contact_name": "Francesca Busuito",
+  "day": "2026-12-12",
+  "start_time": "19:00",
+  "pax": 20,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54068"
+ },
+ {
+  "account": "gingers",
+  "puree_id": "53920",
+  "reference": "212.1",
+  "title": "Bento Lunch for Medical Preceptorship",
+  "client_name": "Woolford Medical Media Ltd",
+  "contact_name": "Imogen March",
+  "day": "2026-12-13",
+  "start_time": null,
+  "pax": 64,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/53920"
  },
  {
   "account": "gingers",
@@ -5598,6 +5637,32 @@ export const PUREE_COPY: PureeCopyRow[] = [
  },
  {
   "account": "gingers",
+  "puree_id": "54053",
+  "reference": "213.1",
+  "title": "Additional Menu",
+  "client_name": "CWBKYH JV",
+  "contact_name": "Mandy Lam",
+  "day": "2026-12-23",
+  "start_time": "12:00",
+  "pax": 200,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54053"
+ },
+ {
+  "account": "gingers",
+  "puree_id": "54054",
+  "reference": "214.1",
+  "title": "Christmas Buffet",
+  "client_name": "CWBKYH JV",
+  "contact_name": "Mandy Lam",
+  "day": "2026-12-23",
+  "start_time": "12:00",
+  "pax": 200,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54054"
+ },
+ {
+  "account": "gingers",
   "puree_id": "53645",
   "reference": "206.1",
   "title": "Feste-ive DO",
@@ -5665,7 +5730,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "account": "gingers",
   "puree_id": "53800",
   "reference": "210.1",
-  "title": "Christmas sit-down lunch",
+  "title": "Christmas Sit Down Lunch",
   "client_name": "FÊTE Event Planner",
   "contact_name": "Cathy Cheung",
   "day": "2026-12-25",
@@ -5777,6 +5842,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": 4,
   "state": "pending",
   "order_url": "https://puree.app/orders/53082"
+ },
+ {
+  "account": "relish",
+  "puree_id": "54076",
+  "reference": "317.1",
+  "title": "Daria & Cristian | Wedding Cocktail Party ",
+  "client_name": "Daria and Cristian",
+  "contact_name": "Daria",
+  "day": "2026-12-31",
+  "start_time": "20:00",
+  "pax": 40,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54076"
  },
  {
   "account": "gingers",
@@ -5948,6 +6026,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/47007"
  },
  {
+  "account": "relish",
+  "puree_id": "54064",
+  "reference": "315.1",
+  "title": "Kate Aitken | Twin Afternoon Tea Baby Shower | Stanley",
+  "client_name": "Kate Aitken",
+  "contact_name": "Kate Aitken",
+  "day": "2027-01-16",
+  "start_time": "15:00",
+  "pax": 27,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54064"
+ },
+ {
   "account": "gingers",
   "puree_id": "49553",
   "reference": "156.1",
@@ -5985,6 +6076,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": 30,
   "state": "pending",
   "order_url": "https://puree.app/orders/52544"
+ },
+ {
+  "account": "gingers",
+  "puree_id": "54057",
+  "reference": "216.1",
+  "title": "Simple Cocktail Party",
+  "client_name": "Broadfield",
+  "contact_name": "Joanne Ngan",
+  "day": "2027-01-28",
+  "start_time": "16:30",
+  "pax": 60,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54057"
  },
  {
   "account": "relish",
@@ -6076,6 +6180,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": null,
   "state": "pending",
   "order_url": "https://puree.app/orders/50965"
+ },
+ {
+  "account": "gingers",
+  "puree_id": "54080",
+  "reference": "218.1",
+  "title": "Simple Cocktail Party",
+  "client_name": "Emily Yu",
+  "contact_name": "Emily Yu",
+  "day": "2027-05-01",
+  "start_time": "10:00",
+  "pax": 80,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54080"
  },
  {
   "account": "relish",
