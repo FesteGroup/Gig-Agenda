@@ -1,7 +1,7 @@
-// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-04.
+// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-05.
 // Server-only. Used by syncPuree when Puree can't be read live (no token / Calendar link). Refreshed daily
 // with scripts/copy-puree-from-calendar.mts.
-export const PUREE_COPY_AT = "2026-12-04";
+export const PUREE_COPY_AT = "2026-12-05";
 
 export interface PureeCopyRow { account: "relish" | "gingers"; puree_id: string; reference: string | null; title: string; client_name: string | null; contact_name: string | null; day: string; start_time: string | null; pax: number | null; state: string | null; order_url: string | null }
 
@@ -4889,9 +4889,9 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "client_name": "Jebsen",
   "contact_name": "Rebecca",
   "day": "2026-12-07",
-  "start_time": "19:00",
+  "start_time": "18:45",
   "pax": 40,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/49622"
  },
  {
@@ -5142,6 +5142,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/52511"
  },
  {
+  "account": "gingers",
+  "puree_id": "54663",
+  "reference": "224.1",
+  "title": "Feste-ive DO",
+  "client_name": "Christina",
+  "contact_name": "Christina",
+  "day": "2026-12-10",
+  "start_time": null,
+  "pax": 30,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54663"
+ },
+ {
   "account": "relish",
   "puree_id": "51519",
   "reference": "262.1",
@@ -5151,7 +5164,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-10",
   "start_time": "12:00",
   "pax": 80,
-  "state": "pending",
+  "state": "declined",
   "order_url": "https://puree.app/orders/51519"
  },
  {
@@ -5337,6 +5350,32 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/47787"
  },
  {
+  "account": "relish",
+  "puree_id": "54783",
+  "reference": "334.1",
+  "title": "Christmas Dinner",
+  "client_name": "Tutku",
+  "contact_name": "Tutku",
+  "day": "2026-12-12",
+  "start_time": null,
+  "pax": 16,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54783"
+ },
+ {
+  "account": "relish",
+  "puree_id": "54787",
+  "reference": "335.1",
+  "title": "Christmas Dinner",
+  "client_name": "Giulia",
+  "contact_name": "Giulia",
+  "day": "2026-12-12",
+  "start_time": null,
+  "pax": 16,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54787"
+ },
+ {
   "account": "gingers",
   "puree_id": "53919",
   "reference": "211.1",
@@ -5374,19 +5413,6 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": 40,
   "state": "expired",
   "order_url": "https://puree.app/orders/42485"
- },
- {
-  "account": "relish",
-  "puree_id": "52286",
-  "reference": "277.1",
-  "title": "Stephen Wong",
-  "client_name": "Stephen Wong",
-  "contact_name": "Stephen Wong",
-  "day": "2026-12-12",
-  "start_time": "16:30",
-  "pax": null,
-  "state": "pending",
-  "order_url": "https://puree.app/orders/52286"
  },
  {
   "account": "gingers",
@@ -5431,13 +5457,13 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "account": "relish",
   "puree_id": "54571",
   "reference": "332.1",
-  "title": "Casual Dining",
+  "title": "Christmas Dinner",
   "client_name": "Stephen Wong",
   "contact_name": "Stephen Wong",
   "day": "2026-12-12",
   "start_time": "19:00",
-  "pax": 44,
-  "state": "pending",
+  "pax": 46,
+  "state": "accepted",
   "order_url": "https://puree.app/orders/54571"
  },
  {
@@ -5476,7 +5502,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-13",
   "start_time": "15:00",
   "pax": 38,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/53058"
  },
  {
@@ -5506,6 +5532,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/54321"
  },
  {
+  "account": "relish",
+  "puree_id": "54790",
+  "reference": "336.1",
+  "title": "Festive Family Dinner — Date TBC",
+  "client_name": "Anir Bhattacharyya",
+  "contact_name": "Anir Bhattacharyya",
+  "day": "2026-12-15",
+  "start_time": null,
+  "pax": 12,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/54790"
+ },
+ {
   "account": "gingers",
   "puree_id": "46755",
   "reference": "137.1",
@@ -5517,6 +5556,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": 25,
   "state": "accepted",
   "order_url": "https://puree.app/orders/46755"
+ },
+ {
+  "account": "relish",
+  "puree_id": "55140",
+  "reference": "337.1",
+  "title": "Margot Carpenter",
+  "client_name": "Margot Carpenter",
+  "contact_name": "Margot Carpenter Carpenter",
+  "day": "2026-12-15",
+  "start_time": "18:00",
+  "pax": null,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/55140"
  },
  {
   "account": "relish",
@@ -5580,7 +5632,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-17",
   "start_time": "16:00",
   "pax": 200,
-  "state": "pending",
+  "state": "declined",
   "order_url": "https://puree.app/orders/52535"
  },
  {
@@ -5676,19 +5728,6 @@ export const PUREE_COPY: PureeCopyRow[] = [
  },
  {
   "account": "relish",
-  "puree_id": "46204",
-  "reference": "126.1",
-  "title": "Hailey",
-  "client_name": "Hailey",
-  "contact_name": "Hailey",
-  "day": "2026-12-19",
-  "start_time": "18:00",
-  "pax": 10,
-  "state": "accepted",
-  "order_url": "https://puree.app/orders/46204"
- },
- {
-  "account": "relish",
   "puree_id": "47989",
   "reference": "173.2",
   "title": "Private party at Belchers Clubhouse",
@@ -5697,8 +5736,21 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-19",
   "start_time": "18:30",
   "pax": 38,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/47989"
+ },
+ {
+  "account": "relish",
+  "puree_id": "46204",
+  "reference": "126.1",
+  "title": "Hailey",
+  "client_name": "Hailey",
+  "contact_name": "Hailey",
+  "day": "2026-12-19",
+  "start_time": "19:30",
+  "pax": 10,
+  "state": "accepted",
+  "order_url": "https://puree.app/orders/46204"
  },
  {
   "account": "relish",
