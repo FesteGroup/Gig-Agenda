@@ -1,7 +1,7 @@
-// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-05.
+// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-06.
 // Server-only. Used by syncPuree when Puree can't be read live (no token / Calendar link). Refreshed daily
 // with scripts/copy-puree-from-calendar.mts.
-export const PUREE_COPY_AT = "2026-12-05";
+export const PUREE_COPY_AT = "2026-12-06";
 
 export interface PureeCopyRow { account: "relish" | "gingers"; puree_id: string; reference: string | null; title: string; client_name: string | null; contact_name: string | null; day: string; start_time: string | null; pax: number | null; state: string | null; order_url: string | null }
 
@@ -5398,7 +5398,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-12",
   "start_time": "12:30",
   "pax": 30,
-  "state": "pending",
+  "state": "expired",
   "order_url": "https://puree.app/orders/52290"
  },
  {
