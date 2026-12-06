@@ -1,7 +1,7 @@
-// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-06.
+// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-07.
 // Server-only. Used by syncPuree when Puree can't be read live (no token / Calendar link). Refreshed daily
 // with scripts/copy-puree-from-calendar.mts.
-export const PUREE_COPY_AT = "2026-12-06";
+export const PUREE_COPY_AT = "2026-12-07";
 
 export interface PureeCopyRow { account: "relish" | "gingers"; puree_id: string; reference: string | null; title: string; client_name: string | null; contact_name: string | null; day: string; start_time: string | null; pax: number | null; state: string | null; order_url: string | null }
 
@@ -4895,6 +4895,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/49622"
  },
  {
+  "account": "relish",
+  "puree_id": "55773",
+  "reference": "338.1",
+  "title": "Ralph Lauren Ocean Terminal",
+  "client_name": "Ralph Lauren Ocean Terminal",
+  "contact_name": "Kent Lam",
+  "day": "2026-12-08",
+  "start_time": null,
+  "pax": null,
+  "state": "accepted",
+  "order_url": "https://puree.app/orders/55773"
+ },
+ {
   "account": "gingers",
   "puree_id": "46940",
   "reference": "139.1",
@@ -4984,6 +4997,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": null,
   "state": "accepted",
   "order_url": "https://puree.app/orders/54555"
+ },
+ {
+  "account": "relish",
+  "puree_id": "55776",
+  "reference": "339",
+  "title": "Event",
+  "client_name": "",
+  "contact_name": "",
+  "day": "2026-12-09",
+  "start_time": null,
+  "pax": null,
+  "state": "submitted",
+  "order_url": "https://puree.app/orders/55776"
  },
  {
   "account": "gingers",
@@ -6321,7 +6347,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2027-01-16",
   "start_time": "15:00",
   "pax": 27,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/54064"
  },
  {
