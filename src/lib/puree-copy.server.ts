@@ -1,7 +1,7 @@
-// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-11.
+// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-12.
 // Server-only. Used by syncPuree when Puree can't be read live (no token / Calendar link). Refreshed daily
 // with scripts/copy-puree-from-calendar.mts.
-export const PUREE_COPY_AT = "2026-12-11";
+export const PUREE_COPY_AT = "2026-12-12";
 
 export interface PureeCopyRow { account: "relish" | "gingers"; puree_id: string; reference: string | null; title: string; client_name: string | null; contact_name: string | null; day: string; start_time: string | null; pax: number | null; state: string | null; order_url: string | null }
 
@@ -5623,19 +5623,6 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/47505"
  },
  {
-  "account": "relish",
-  "puree_id": "60000",
-  "reference": "347.1",
-  "title": "T&C",
-  "client_name": "Abby Cadman",
-  "contact_name": "Abby Cadman",
-  "day": "2026-12-13",
-  "start_time": "13:00",
-  "pax": 30,
-  "state": "accepted",
-  "order_url": "https://puree.app/orders/60000"
- },
- {
   "account": "gingers",
   "puree_id": "53058",
   "reference": "200.2",
@@ -5660,6 +5647,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": null,
   "state": "accepted",
   "order_url": "https://puree.app/orders/64130"
+ },
+ {
+  "account": "relish",
+  "puree_id": "71161",
+  "reference": "371.1",
+  "title": "100 S’mores cookies",
+  "client_name": "Ralph Lauren Ocean Terminal",
+  "contact_name": "Kent Lam",
+  "day": "2026-12-14",
+  "start_time": null,
+  "pax": null,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/71161"
  },
  {
   "account": "gingers",
@@ -5853,7 +5853,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-18",
   "start_time": null,
   "pax": 10,
-  "state": "pending",
+  "state": "expired",
   "order_url": "https://puree.app/orders/53260"
  },
  {
@@ -6237,7 +6237,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "account": "gingers",
   "puree_id": "64120",
   "reference": "238.1",
-  "title": "Denise Wilson",
+  "title": "Feste-ive DO",
   "client_name": "Denise Wilson",
   "contact_name": "Duncan Wilson",
   "day": "2026-12-24",
@@ -6276,7 +6276,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "account": "gingers",
   "puree_id": "45927",
   "reference": "117.2",
-  "title": "Kate Westwood",
+  "title": "Feste-ive DO",
   "client_name": "Kate Westwood",
   "contact_name": "Kate Westwood",
   "day": "2026-12-25",
@@ -6289,7 +6289,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "account": "gingers",
   "puree_id": "46495",
   "reference": "128.1",
-  "title": "James Westwood",
+  "title": "Feste-ive DO",
   "client_name": "James Westwood",
   "contact_name": "James Westwood",
   "day": "2026-12-25",
@@ -6321,7 +6321,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-25",
   "start_time": null,
   "pax": 15,
-  "state": "pending",
+  "state": "declined",
   "order_url": "https://puree.app/orders/56062"
  },
  {
@@ -6333,8 +6333,8 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "contact_name": "Cathy Cheung",
   "day": "2026-12-25",
   "start_time": "12:00",
-  "pax": 12,
-  "state": "pending",
+  "pax": 11,
+  "state": "expired",
   "order_url": "https://puree.app/orders/53800"
  },
  {
@@ -6456,6 +6456,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
  },
  {
   "account": "relish",
+  "puree_id": "71139",
+  "reference": "370.1",
+  "title": "Amanda Foster",
+  "client_name": "Amanda Foster",
+  "contact_name": "Amanda Foster",
+  "day": "2026-12-31",
+  "start_time": "18:00",
+  "pax": 30,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/71139"
+ },
+ {
+  "account": "relish",
   "puree_id": "53082",
   "reference": "306.1",
   "title": "New Year's Eve Dining aboard Gaiole",
@@ -6536,11 +6549,11 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "account": "gingers",
   "puree_id": "55859",
   "reference": "227.1",
-  "title": "BBQ Buffet Party",
+  "title": "BBQ with Chef",
   "client_name": "Chewy International Foods Ltd.",
   "contact_name": "Diana Mok",
   "day": "2027-01-01",
-  "start_time": "12:30",
+  "start_time": "19:00",
   "pax": 20,
   "state": "pending",
   "order_url": "https://puree.app/orders/55859"
@@ -6947,6 +6960,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": 300,
   "state": "declined",
   "order_url": "https://puree.app/orders/44069"
+ },
+ {
+  "account": "relish",
+  "puree_id": "71136",
+  "reference": "369.1",
+  "title": "Georgia Cutt",
+  "client_name": "Georgia Cutt",
+  "contact_name": "Georgia Cutt",
+  "day": "2027-03-06",
+  "start_time": "20:00",
+  "pax": 60,
+  "state": "pending",
+  "order_url": "https://puree.app/orders/71136"
  },
  {
   "account": "gingers",
