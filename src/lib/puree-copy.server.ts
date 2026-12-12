@@ -1,7 +1,7 @@
-// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-12.
+// Copy of the Relish and Gingers Puree orders from the Calendar app (all states), copied 2026-12-13.
 // Server-only. Used by syncPuree when Puree can't be read live (no token / Calendar link). Refreshed daily
 // with scripts/copy-puree-from-calendar.mts.
-export const PUREE_COPY_AT = "2026-12-12";
+export const PUREE_COPY_AT = "2026-12-13";
 
 export interface PureeCopyRow { account: "relish" | "gingers"; puree_id: string; reference: string | null; title: string; client_name: string | null; contact_name: string | null; day: string; start_time: string | null; pax: number | null; state: string | null; order_url: string | null }
 
@@ -5658,7 +5658,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-14",
   "start_time": null,
   "pax": null,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/71161"
  },
  {
@@ -5701,6 +5701,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "order_url": "https://puree.app/orders/64126"
  },
  {
+  "account": "relish",
+  "puree_id": "71352",
+  "reference": "373",
+  "title": "Event",
+  "client_name": "",
+  "contact_name": "",
+  "day": "2026-12-15",
+  "start_time": null,
+  "pax": null,
+  "state": "submitted",
+  "order_url": "https://puree.app/orders/71352"
+ },
+ {
   "account": "gingers",
   "puree_id": "46755",
   "reference": "137.1",
@@ -5725,6 +5738,19 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "pax": 40,
   "state": "accepted",
   "order_url": "https://puree.app/orders/57698"
+ },
+ {
+  "account": "relish",
+  "puree_id": "71349",
+  "reference": "372",
+  "title": "Event",
+  "client_name": "",
+  "contact_name": "",
+  "day": "2026-12-16",
+  "start_time": null,
+  "pax": null,
+  "state": "submitted",
+  "order_url": "https://puree.app/orders/71349"
  },
  {
   "account": "gingers",
@@ -6022,7 +6048,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2026-12-21",
   "start_time": null,
   "pax": 34,
-  "state": "pending",
+  "state": "expired",
   "order_url": "https://puree.app/orders/49974"
  },
  {
@@ -6555,7 +6581,7 @@ export const PUREE_COPY: PureeCopyRow[] = [
   "day": "2027-01-01",
   "start_time": "19:00",
   "pax": 20,
-  "state": "pending",
+  "state": "accepted",
   "order_url": "https://puree.app/orders/55859"
  },
  {
